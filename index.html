@@ -1,0 +1,81 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaLab Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Media<span>Lab.</span></div>
+    <div class="status">● SYSTEM ONLINE</div>
+</header>
+
+<main class="container">
+
+    <h1>Media Workspace</h1>
+    <p class="subtitle">
+        Upload, tampilkan, dan kelola video, gambar, serta audio.
+    </p>
+
+    <div class="upload-area" id="uploadArea">
+        <div class="upload-icon">📁</div>
+        <h2>Upload Media</h2>
+        <p>Drag & drop file atau pilih dari perangkat.</p>
+
+        <label for="fileInput" class="upload-btn">
+            + Pilih Media
+        </label>
+
+        <input type="file"
+               id="fileInput"
+               accept="image/*,video/*,audio/*"
+               multiple>
+    </div>
+
+    <div class="stats">
+        <div class="stat-card">
+            <span>🎬 Video</span>
+            <h2 id="videoCount">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>🖼️ Gambar</span>
+            <h2 id="imageCount">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>🎵 Audio</span>
+            <h2 id="audioCount">0</h2>
+        </div>
+    </div>
+
+    <div class="filters">
+        <button class="filter active" data-type="all">Semua</button>
+        <button class="filter" data-type="video">Video</button>
+        <button class="filter" data-type="image">Gambar</button>
+        <button class="filter" data-type="audio">Audio</button>
+    </div>
+
+    <div class="section-title">
+        <h2>Media Library</h2>
+        <span id="counter">0 Media</span>
+    </div>
+
+    <div class="media-grid" id="mediaGrid"></div>
+
+</main>
+
+<footer>
+    MediaLab Studio © 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
